@@ -1,0 +1,89 @@
+{
+ "job": "M36__RiLA600_ASI6200MMPro_3bin",
+ "gain_settings": "2025-01-17: GAIN 200 (EGAIN 0.078)",
+ "n_sky_reject_B": 0,
+ "n_align_fail_B": 0,
+ "n_sky_reject_V": 0,
+ "n_align_fail_V": 0,
+ "qc_by_exposure": "B30s 10/10; B60s 10/10; B120s 10/10; V30s 10/10; V60s 10/10; V120s 10/10",
+ "stack_by_exposure": "B30s 10; B60s 10; B120s 10; V30s 10; V60s 10; V120s 10",
+ "n_qc_pass_B": 30,
+ "n_stacked_B": 30,
+ "n_qc_pass_V": 30,
+ "n_stacked_V": 30,
+ "stack_diag": "",
+ "headers": [
+  {
+   "night": "M36_LIGHT_-_2025-01-17_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 30.0,
+   "frame": "M36_LIGHT_B_2025-01-17-09-44-04_30sec_RiLA600_ASI6200MMPro_-30c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -30.0,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "M36_LIGHT_-_2025-01-17_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 60.0,
+   "frame": "M36_LIGHT_B_2025-01-17-09-50-38_60sec_RiLA600_ASI6200MMPro_-30c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -30.1,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "M36_LIGHT_-_2025-01-17_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 120.0,
+   "frame": "M36_LIGHT_B_2025-01-17-10-47-02_120sec_RiLA600_ASI6200MMPro_-30c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -30.0,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "M36_LIGHT_-_2025-01-17_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 30.0,
+   "frame": "M36_LIGHT_V_2025-01-17-09-30-45_30sec_RiLA600_ASI6200MMPro_-20c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -20.8,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "M36_LIGHT_-_2025-01-17_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 60.0,
+   "frame": "M36_LIGHT_V_2025-01-17-10-02-14_60sec_RiLA600_ASI6200MMPro_-30c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -30.0,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "M36_LIGHT_-_2025-01-17_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 120.0,
+   "frame": "M36_LIGHT_V_2025-01-17-11-08-38_120sec_RiLA600_ASI6200MMPro_-30c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -30.0,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  }
+ ]
+}

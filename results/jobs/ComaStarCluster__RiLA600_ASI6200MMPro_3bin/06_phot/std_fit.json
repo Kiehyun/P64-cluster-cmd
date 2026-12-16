@@ -1,0 +1,184 @@
+{
+ "job": "ComaStarCluster__RiLA600_ASI6200MMPro_3bin",
+ "cluster": "ComaStarCluster",
+ "combo": "RiLA600_ASI6200MMPro_3bin",
+ "nights": "2025-02-13",
+ "n_nights": 1,
+ "fwhm_B_px": 4.615097042972197,
+ "fwhm_V_px": 4.581522329577105,
+ "pixscale": 0.778408622727384,
+ "r_ap_px": 4.615097042972197,
+ "ap_fwhm": 1.0,
+ "n_det": 1590,
+ "n_good": 839,
+ "n_gaia": 246,
+ "n_comp_cand": 5,
+ "sat_adu": 65535.0,
+ "sat_src": "평탄부(같은 최대값 화소 ≥3개) 58장의 중앙값",
+ "lin_frac": 0.75,
+ "frames_B": 19,
+ "frames_V": 19,
+ "match_arcsec_med": 0.3413198015891673,
+ "phot": {
+  "method": "aper",
+  "frac_crowd": 0.013888888888888888,
+  "globular": false,
+  "epsf_n_B": 47,
+  "epsf_n_V": 47,
+  "n_added_gc": 0,
+  "psf_apcorr_B": {
+   "n": 55,
+   "terms": 6,
+   "rms_before": 0.02580424864508163,
+   "rms_after": 0.01599472048220754,
+   "range": 0.05593323595126762
+  },
+  "psf_apcorr_V": {
+   "n": 56,
+   "terms": 6,
+   "rms_before": 0.0149411306685355,
+   "rms_after": 0.009862578416642379,
+   "range": 0.048964936389445046
+  },
+  "psf_minus_ap_B": {
+   "n": 57,
+   "median": -0.002084248920720455,
+   "rsd": 0.015994720482207913
+  },
+  "psf_minus_ap_bins_B": [
+   {
+    "bin": -14.0,
+    "n": 4,
+    "median": -0.0016376461247169516,
+    "rsd": 0.0029076623339957656
+   },
+   {
+    "bin": -13.0,
+    "n": 8,
+    "median": 0.0029340700394104857,
+    "rsd": 0.012156648480320083
+   },
+   {
+    "bin": -12.0,
+    "n": 16,
+    "median": -0.006062642413428243,
+    "rsd": 0.009795171850853868
+   },
+   {
+    "bin": -11.0,
+    "n": 19,
+    "median": 0.006664820710494013,
+    "rsd": 0.025666738960905093
+   },
+   {
+    "bin": -10.0,
+    "n": 10,
+    "median": 0.0033402689517529893,
+    "rsd": 0.03374144974878256
+   }
+  ],
+  "psf_minus_ap_V": {
+   "n": 57,
+   "median": -0.001528575665393106,
+   "rsd": 0.009862578416643408
+  },
+  "psf_minus_ap_bins_V": [
+   {
+    "bin": -14.0,
+    "n": 5,
+    "median": 0.0057248229202144785,
+    "rsd": 0.007148515912908677
+   },
+   {
+    "bin": -13.0,
+    "n": 7,
+    "median": 0.001678516423636367,
+    "rsd": 0.012009488700835848
+   },
+   {
+    "bin": -12.0,
+    "n": 19,
+    "median": -0.002596888717869561,
+    "rsd": 0.004915021881490487
+   },
+   {
+    "bin": -11.0,
+    "n": 23,
+    "median": -0.001528575665393106,
+    "rsd": 0.013831988700431577
+   },
+   {
+    "bin": -10.0,
+    "n": 3,
+    "median": -0.00337757804322969,
+    "rsd": 0.014401751995808627
+   }
+  ],
+  "quickstd_aper": {
+   "V": null,
+   "BV": null
+  },
+  "quickstd_psf": {
+   "V": null,
+   "BV": null
+  },
+  "quickstd_n": 5,
+  "n_sat_B": 7,
+  "n_short_B": 3,
+  "n_wing_B": 3,
+  "n_lost_B": 1,
+  "n_sat_V": 10,
+  "n_short_V": 5,
+  "n_wing_V": 4,
+  "n_lost_V": 1,
+  "short": {
+   "B": {
+    "exptime": 30.0,
+    "n_frames": 3,
+    "overlap_n": 19,
+    "offset": -0.0026287638961761672,
+    "rms": 0.008094944814200956,
+    "joined": true,
+    "n_recovered": 3
+   },
+   "V": {
+    "exptime": 30.0,
+    "n_frames": 3,
+    "overlap_n": 28,
+    "offset": -0.005632028871065842,
+    "rms": 0.008408218254266282,
+    "joined": true,
+    "n_recovered": 5
+   }
+  }
+ },
+ "phot_method": "aper",
+ "fail": "비교성 5개(< 8) → 표준화 못 함",
+ "framecheck": {
+  "B": [],
+  "B_frames": 5,
+  "B_overall_scatter": 0.04974724358745059,
+  "V": [],
+  "V_frames": 5,
+  "V_overall_scatter": 0.03744107676040303,
+  "n_var_cand": 0
+ },
+ "member_src": "Hunt & Reffert 2023 (Melotte_111), Prob ≥ 0.5",
+ "n_hr23_total": 271,
+ "n_member_matched": 0,
+ "n_member_good": 0,
+ "multi_exposure": true,
+ "exptimes": "B:30,60,90,120,150; V:30,60,90,120,150",
+ "n_short_frames_B": 3,
+ "n_long_frames_B": 16,
+ "n_short_frames_V": 3,
+ "n_long_frames_V": 16,
+ "short_used": true,
+ "V_bright_main": null,
+ "V_bright_all": null,
+ "n_member_from_short": 0,
+ "n_member_wing": 0,
+ "V_member_min": null,
+ "V_member_max": null,
+ "multi_exposure_any": true
+}

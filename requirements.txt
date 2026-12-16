@@ -1,0 +1,26 @@
+# Python packages for this repository (pip).  Python >= 3.11 (tomllib); tested with 3.12.16.
+# 이 저장소의 파이썬 패키지(pip). 파이썬 3.11 이상(tomllib 사용), 3.12.16 에서 시험.
+#   pip install -r requirements.txt
+# Needed only for the pipeline in code/ (it needs the raw frames). The tables, numbers and figures
+# of the paper are made by R from results/ (see code/R/install_packages.R).
+# 파이썬은 원자료가 있어야 도는 파이프라인(code/)에만 필요하다. 논문 표·수치·그림은 R 로 만든다.
+#
+# Lower bounds = what the code needs. First comment = version installed where the public version
+# was checked (Windows 11, 2026-12); "paper:" = version used for the paper's run (Ubuntu Linux,
+# 2026-10, also written into the manuscript).
+# 하한 = 코드가 요구하는 판, 주석 = 공개판 점검 환경의 판, paper: = 논문 처리에 쓴 판.
+astropy>=7.0          # 8.0.1   paper: 8.0.0   FITS, WCS, coordinates
+astroquery>=0.4.9     # 0.4.11  Gaia DR3 and VizieR catalogues (HR23, CG20, Dias21, Harris)
+photutils>=2.0        # 2.3.0   paper: 3.0.0   aperture and ePSF photometry
+numpy>=2.0            # 2.5.4
+pandas>=2.2           # 3.0.6
+scipy>=1.13           # 1.18.1
+sep>=1.2              # 1.4.1   paper: 1.4.1   background, detection
+astroalign>=2.5       # 2.6.2   paper: 2.6.2   frame alignment
+ccdproc>=2.4          # 2.5.1   master bias/dark/flat combination
+reproject>=0.13       # 0.21.0  WCS re-projection of frames that astroalign cannot align
+astropy-healpix>=1.0  # 2.0.1   Bayestar19 pixels (08_03)
+matplotlib>=3.9       # 3.11.2  QC plots
+scikit-image>=0.22    # 0.26.0  resampling to a common pixel scale (06_01)
+tifffile              # 2026.9.20  only for the deep-sky finishing step of 06_01 (not used by the CMD pipeline)
+pillow                # 12.3.0     same

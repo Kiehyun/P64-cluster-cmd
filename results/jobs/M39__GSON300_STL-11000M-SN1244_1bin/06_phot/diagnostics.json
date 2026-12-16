@@ -1,0 +1,113 @@
+{
+ "job": "M39__GSON300_STL-11000M-SN1244_1bin",
+ "gain_settings": "2025-09-10: GAIN 0.8 (EGAIN 0)",
+ "n_sky_reject_B": 0,
+ "n_align_fail_B": 0,
+ "n_sky_reject_V": 0,
+ "n_align_fail_V": 0,
+ "qc_by_exposure": "B30s 4/4; B60s 4/4; B90s 4/4; B120s 4/4; V30s 4/4; V60s 4/4; V90s 4/4; V120s 4/4",
+ "stack_by_exposure": "B30s 4; B60s 4; B90s 4; B120s 4; V30s 4; V60s 4; V90s 4; V120s 4",
+ "n_qc_pass_B": 16,
+ "n_stacked_B": 16,
+ "n_qc_pass_V": 16,
+ "n_stacked_V": 16,
+ "stack_diag": "",
+ "headers": [
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "B",
+   "exptime": 30.0,
+   "frame": "M39_LIGHT_B_2025-09-10-13-17-52_30sec_GSON300_STL-11000M-SN1244_5c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 5.32518787168564,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "B",
+   "exptime": 60.0,
+   "frame": "M39_LIGHT_B_2025-09-10-13-27-20_60sec_GSON300_STL-11000M-SN1244_5c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 5.32518787168564,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "B",
+   "exptime": 90.0,
+   "frame": "M39_LIGHT_B_2025-09-10-13-29-19_90sec_GSON300_STL-11000M-SN1244_5c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 5.32518787168564,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "B",
+   "exptime": 120.0,
+   "frame": "M39_LIGHT_B_2025-09-10-14-00-31_120sec_GSON300_STL-11000M-SN1244_4c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 4.8897595633313,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "V",
+   "exptime": 30.0,
+   "frame": "M39_LIGHT_V_2025-09-10-13-19-35_30sec_GSON300_STL-11000M-SN1244_4c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 4.8897595633313,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "V",
+   "exptime": 60.0,
+   "frame": "M39_LIGHT_V_2025-09-10-13-25-13_60sec_GSON300_STL-11000M-SN1244_4c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 4.8897595633313,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "V",
+   "exptime": 90.0,
+   "frame": "M39_LIGHT_V_2025-09-10-13-31-54_90sec_GSON300_STL-11000M-SN1244_4c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 4.8897595633313,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "M39_LIGHT_-_2025-09-10_-_GSON300_STL-11000M-SN1244_-_1bin",
+   "filter": "V",
+   "exptime": 120.0,
+   "frame": "M39_LIGHT_V_2025-09-10-13-40-52_120sec_GSON300_STL-11000M-SN1244_5c_1bin.fit",
+   "GAIN": 0.8,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": 5.32518787168564,
+   "SET-TEMP": 5.0,
+   "XBINNING": 1
+  }
+ ]
+}

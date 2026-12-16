@@ -1,0 +1,37 @@
+# conda environment for this repository / 이 저장소용 conda 환경
+#   conda env create -f environment.yml
+#   conda activate p64-cluster-cmd
+# R reproduces the paper's tables, numbers and figures from results/ (no raw data needed).
+# Python = requirements.txt, needed only for the pipeline in code/ (raw frames required).
+# R 만 있으면 results/ 에서 논문 표·수치·그림을 다시 만든다. 파이썬은 원자료가 있을 때 파이프라인용.
+name: p64-cluster-cmd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - astropy>=7.0
+  - astroquery>=0.4.9
+  - photutils>=2.0
+  - numpy>=2.0
+  - pandas>=2.2
+  - scipy>=1.13
+  - sep>=1.2
+  - astroalign>=2.5
+  - ccdproc>=2.4
+  - reproject>=0.13
+  - astropy-healpix>=1.0
+  - matplotlib>=3.9
+  - scikit-image>=0.22
+  - tifffile
+  - pillow
+  # R for code/R and figures/scripts  (R: 논문 표·그림)
+  - r-base>=4.3
+  - r-tidyverse
+  - r-patchwork
+  - r-ragg
+  - r-systemfonts
+  - r-scales
+  - r-jsonlite
+  - r-rcpp
+  - r-ggrepel
+  - r-sysfonts

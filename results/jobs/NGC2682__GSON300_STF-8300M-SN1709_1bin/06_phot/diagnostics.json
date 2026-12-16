@@ -1,0 +1,113 @@
+{
+ "job": "NGC2682__GSON300_STF-8300M-SN1709_1bin",
+ "gain_settings": "2025-04-29: GAIN 0.37 (EGAIN 0)",
+ "n_sky_reject_B": 0,
+ "n_align_fail_B": 1,
+ "n_sky_reject_V": 0,
+ "n_align_fail_V": 6,
+ "qc_by_exposure": "B30s 4/5 [few_stars 1]; B60s 3/5 [transparency 1, fwhm 1, few_stars 1]; B90s 4/5 [fwhm 1]; B120s 2/5 [transparency 2, few_stars 1]; V30s 3/5 [transparency 1, few_stars 1]; V60s 3/5 [few_stars 2]; V90s 2/5 [fwhm 1, transparency 2, few_stars 2]; V120s 2/5 [transparency 3, few_stars 2]",
+ "stack_by_exposure": "B30s 4; B60s 3; B90s 4; B120s 1(정렬 실패 1); V30s 3; V60s 1(정렬 실패 2); V90s 0(정렬 실패 2); V120s 0(정렬 실패 2)",
+ "n_qc_pass_B": 13,
+ "n_stacked_B": 12,
+ "n_qc_pass_V": 10,
+ "n_stacked_V": 4,
+ "stack_diag": "B: QC 통과 13장 중 정렬 실패 1장 → 스택 12장; V: QC 통과 10장 중 정렬 실패 6장 → 스택 4장; 스택 FWHM 비정상(B 8.58·V 1.39 px)",
+ "headers": [
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 30.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-27-21_30sec_GSON300_STF-8300M-SN1709_-17c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -17.7996211096433,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 60.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-33-25_60sec_GSON300_STF-8300M-SN1709_-18c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.2319950085544,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 90.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-35-12_90sec_GSON300_STF-8300M-SN1709_-18c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.6658629715162,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 120.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-47-02_120sec_GSON300_STF-8300M-SN1709_-18c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.6658629715162,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "V",
+   "exptime": 30.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-28-39_30sec_GSON300_STF-8300M-SN1709_-17c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -17.7996211096433,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "V",
+   "exptime": 60.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-32-19_60sec_GSON300_STF-8300M-SN1709_-17c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -17.7996211096433,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "V",
+   "exptime": 90.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-37-31_90sec_GSON300_STF-8300M-SN1709_-18c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.6658629715162,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "V",
+   "exptime": 120.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-44-57_120sec_GSON300_STF-8300M-SN1709_-18c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.2319950085544,
+   "SET-TEMP": -20.0,
+   "XBINNING": 1
+  }
+ ]
+}

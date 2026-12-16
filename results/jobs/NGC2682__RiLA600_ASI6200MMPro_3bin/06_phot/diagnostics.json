@@ -1,0 +1,113 @@
+{
+ "job": "NGC2682__RiLA600_ASI6200MMPro_3bin",
+ "gain_settings": "2025-04-29: GAIN 200 (EGAIN 0.078)",
+ "n_sky_reject_B": 0,
+ "n_align_fail_B": 0,
+ "n_sky_reject_V": 0,
+ "n_align_fail_V": 0,
+ "qc_by_exposure": "B30s 4/4; B60s 4/4; B90s 4/4; B120s 4/4; V30s 4/4; V60s 4/4; V90s 4/4; V120s 4/4",
+ "stack_by_exposure": "B30s 4; B60s 4; B90s 4; B120s 4; V30s 4; V60s 4; V90s 4; V120s 4",
+ "n_qc_pass_B": 16,
+ "n_stacked_B": 16,
+ "n_qc_pass_V": 16,
+ "n_stacked_V": 16,
+ "stack_diag": "",
+ "headers": [
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 30.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-23-21_30sec_RiLA600_ASI6200MMPro_-18c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.3,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 60.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-27-46_60sec_RiLA600_ASI6200MMPro_-18c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.7,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 90.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-28-55_90sec_RiLA600_ASI6200MMPro_-18c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.8,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 120.0,
+   "frame": "NGC2682_LIGHT_B_2025-04-29-11-38-20_120sec_RiLA600_ASI6200MMPro_-19c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -19.1,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 30.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-24-02_30sec_RiLA600_ASI6200MMPro_-18c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.3,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 60.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-26-34_60sec_RiLA600_ASI6200MMPro_-18c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.6,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 90.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-30-36_90sec_RiLA600_ASI6200MMPro_-18c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -18.8,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC2682_LIGHT_-_2025-04-29_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 120.0,
+   "frame": "NGC2682_LIGHT_V_2025-04-29-11-36-09_120sec_RiLA600_ASI6200MMPro_-19c_3bin.fit",
+   "GAIN": 200,
+   "EGAIN": 0.077999994158745,
+   "OFFSET": 0,
+   "CCD-TEMP": -19.1,
+   "SET-TEMP": -20.0,
+   "XBINNING": 3
+  }
+ ]
+}

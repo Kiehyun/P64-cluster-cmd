@@ -1,0 +1,77 @@
+{
+ "job": "NGC869__RiLA600_ASI6200MMPro_3bin",
+ "gain_settings": "2024-12-23: GAIN 350 (EGAIN 0.01387)",
+ "n_sky_reject_B": 0,
+ "n_align_fail_B": 0,
+ "n_sky_reject_V": 10,
+ "n_align_fail_V": 0,
+ "qc_by_exposure": "B30s 10/10; B60s 20/20; B120s 10/10; V30s 10/10; V120s 0/10 [sky_bright 10]",
+ "stack_by_exposure": "B30s 10; B60s 20; B120s 10; V30s 10; V120s 0",
+ "n_qc_pass_B": 40,
+ "n_stacked_B": 40,
+ "n_qc_pass_V": 10,
+ "n_stacked_V": 10,
+ "stack_diag": "하늘 > 포화 50% QC 제외 B 0·V 10장",
+ "headers": [
+  {
+   "night": "NGC869_LIGHT_-_2024-12-23_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 30.0,
+   "frame": "NGC869_LIGHT_B_2024-12-23-13-51-57_30sec_RiLA600_ASI6200MMPro_-7c_3bin.fit",
+   "GAIN": 350,
+   "EGAIN": 0.013870579190552,
+   "OFFSET": 0,
+   "CCD-TEMP": -7.6,
+   "SET-TEMP": -11.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC869_LIGHT_-_2024-12-23_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 60.0,
+   "frame": "NGC869_LIGHT_B_2024-12-23-13-54-03_60sec_RiLA600_ASI6200MMPro_-15c_3bin.fit",
+   "GAIN": 350,
+   "EGAIN": 0.013870579190552,
+   "OFFSET": 0,
+   "CCD-TEMP": -15.1,
+   "SET-TEMP": -22.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC869_LIGHT_-_2024-12-23_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "B",
+   "exptime": 120.0,
+   "frame": "NGC869_LIGHT_B_2024-12-23-13-57-36_120sec_RiLA600_ASI6200MMPro_-26c_3bin.fit",
+   "GAIN": 350,
+   "EGAIN": 0.013870579190552,
+   "OFFSET": 0,
+   "CCD-TEMP": -26.3,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC869_LIGHT_-_2024-12-23_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 30.0,
+   "frame": "NGC869_LIGHT_V_2024-12-23-13-52-39_30sec_RiLA600_ASI6200MMPro_-9c_3bin.fit",
+   "GAIN": 350,
+   "EGAIN": 0.013870579190552,
+   "OFFSET": 0,
+   "CCD-TEMP": -9.8,
+   "SET-TEMP": -14.0,
+   "XBINNING": 3
+  },
+  {
+   "night": "NGC869_LIGHT_-_2024-12-23_-_RiLA600_ASI6200MMPro_-_3bin",
+   "filter": "V",
+   "exptime": 120.0,
+   "frame": "NGC869_LIGHT_V_2024-12-23-13-59-48_120sec_RiLA600_ASI6200MMPro_-30c_3bin.fit",
+   "GAIN": 350,
+   "EGAIN": 0.013870579190552,
+   "OFFSET": 0,
+   "CCD-TEMP": -30.3,
+   "SET-TEMP": -30.0,
+   "XBINNING": 3
+  }
+ ]
+}

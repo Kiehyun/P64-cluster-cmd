@@ -1,0 +1,160 @@
+{
+ "job": "ComaStarCluster__GSON300_STF-8300M-SN1709_1bin",
+ "cluster": "ComaStarCluster",
+ "combo": "GSON300_STF-8300M-SN1709_1bin",
+ "nights": "2025-02-13",
+ "n_nights": 1,
+ "fwhm_B_px": 6.034226777662625,
+ "fwhm_V_px": 6.628794832856358,
+ "pixscale": 0.9364035677200366,
+ "r_ap_px": 6.628794832856358,
+ "ap_fwhm": 1.0,
+ "n_det": 1630,
+ "n_good": 715,
+ "n_gaia": 193,
+ "n_comp_cand": 1,
+ "sat_adu": 65535.0,
+ "sat_src": "평탄부(같은 최대값 화소 ≥3개) 51장의 중앙값",
+ "lin_frac": 0.75,
+ "frames_B": 14,
+ "frames_V": 15,
+ "match_arcsec_med": 0.7841012838110019,
+ "phot": {
+  "method": "aper",
+  "frac_crowd": 0.0,
+  "globular": false,
+  "epsf_n_B": 19,
+  "epsf_n_V": 19,
+  "n_added_gc": 0,
+  "psf_apcorr_B": {
+   "n": 25,
+   "terms": 1,
+   "rms_before": 0.035540433824163484,
+   "rms_after": 0.035540433824163484,
+   "range": 0.0
+  },
+  "psf_apcorr_V": {
+   "n": 26,
+   "terms": 1,
+   "rms_before": 0.04303299987612117,
+   "rms_after": 0.04303299987612117,
+   "range": 0.0
+  },
+  "psf_minus_ap_B": {
+   "n": 26,
+   "median": 0.0022667290667302,
+   "rsd": 0.035540433824163484
+  },
+  "psf_minus_ap_bins_B": [
+   {
+    "bin": -13.0,
+    "n": 7,
+    "median": -0.007607626113701471,
+    "rsd": 0.02563047604998
+   },
+   {
+    "bin": -12.0,
+    "n": 10,
+    "median": 0.019756986668062915,
+    "rsd": 0.06147148974389936
+   },
+   {
+    "bin": -11.0,
+    "n": 8,
+    "median": -0.0031532435900629707,
+    "rsd": 0.06875691717751904
+   }
+  ],
+  "psf_minus_ap_V": {
+   "n": 26,
+   "median": -0.007943277267759896,
+   "rsd": 0.04303299987612117
+  },
+  "psf_minus_ap_bins_V": [
+   {
+    "bin": -13.0,
+    "n": 4,
+    "median": 0.005066127072820947,
+    "rsd": 0.014845701288603918
+   },
+   {
+    "bin": -12.0,
+    "n": 11,
+    "median": -0.019140075368405007,
+    "rsd": 0.04404049666356628
+   },
+   {
+    "bin": -11.0,
+    "n": 9,
+    "median": 0.011570047949428286,
+    "rsd": 0.07608452735206597
+   }
+  ],
+  "quickstd_aper": {
+   "V": null,
+   "BV": null
+  },
+  "quickstd_psf": {
+   "V": null,
+   "BV": null
+  },
+  "quickstd_n": 1,
+  "n_sat_B": 7,
+  "n_short_B": 2,
+  "n_wing_B": 4,
+  "n_lost_B": 1,
+  "n_sat_V": 8,
+  "n_short_V": 0,
+  "n_wing_V": 7,
+  "n_lost_V": 1,
+  "short": {
+   "B": {
+    "exptime": 30.0,
+    "n_frames": 4,
+    "overlap_n": 17,
+    "offset": 0.007245518532977613,
+    "rms": 0.030429307183336272,
+    "joined": true,
+    "n_recovered": 2
+   },
+   "V": {
+    "exptime": 30.0,
+    "n_frames": 4,
+    "overlap_n": 19,
+    "offset": -0.016748642342804487,
+    "rms": 0.029717574116911647,
+    "joined": true,
+    "n_recovered": 0
+   }
+  }
+ },
+ "phot_method": "aper",
+ "fail": "비교성 1개(< 8) → 표준화 못 함",
+ "framecheck": {
+  "B": [],
+  "B_frames": 5,
+  "B_overall_scatter": 0.10175254753835467,
+  "V": [],
+  "V_frames": 5,
+  "V_overall_scatter": 0.05428381818290794,
+  "n_var_cand": 0
+ },
+ "member_src": "Hunt & Reffert 2023 (Melotte_111), Prob ≥ 0.5",
+ "n_hr23_total": 271,
+ "n_member_matched": 0,
+ "n_member_good": 0,
+ "multi_exposure": true,
+ "exptimes": "B:30,60,90,120,150; V:30,60,90,120,150",
+ "n_short_frames_B": 4,
+ "n_long_frames_B": 10,
+ "n_short_frames_V": 4,
+ "n_long_frames_V": 11,
+ "short_used": true,
+ "V_bright_main": null,
+ "V_bright_all": null,
+ "n_member_from_short": 0,
+ "n_member_wing": 0,
+ "V_member_min": null,
+ "V_member_max": null,
+ "multi_exposure_any": true
+}

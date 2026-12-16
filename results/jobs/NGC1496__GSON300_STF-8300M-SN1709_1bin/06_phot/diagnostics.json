@@ -1,0 +1,77 @@
+{
+ "job": "NGC1496__GSON300_STF-8300M-SN1709_1bin",
+ "gain_settings": "2025-03-09: GAIN 0.37 (EGAIN 0)",
+ "n_sky_reject_B": 0,
+ "n_align_fail_B": 0,
+ "n_sky_reject_V": 0,
+ "n_align_fail_V": 0,
+ "qc_by_exposure": "B30s 3/3; B60s 4/4; B120s 2/2; V30s 3/3; V120s 2/2",
+ "stack_by_exposure": "B30s 3; B60s 4; B120s 2; V30s 3; V120s 2",
+ "n_qc_pass_B": 9,
+ "n_stacked_B": 9,
+ "n_qc_pass_V": 5,
+ "n_stacked_V": 5,
+ "stack_diag": "",
+ "headers": [
+  {
+   "night": "NGC1496_LIGHT_-_2025-03-09_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 30.0,
+   "frame": "NGC1496_LIGHT_B_2025-03-09-14-27-01_30sec_GSON300_STF-8300M-SN1709_-28c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -28.2541084540509,
+   "SET-TEMP": -30.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC1496_LIGHT_-_2025-03-09_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 60.0,
+   "frame": "NGC1496_LIGHT_B_2025-03-09-14-30-20_60sec_GSON300_STF-8300M-SN1709_-28c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -28.2541084540509,
+   "SET-TEMP": -30.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC1496_LIGHT_-_2025-03-09_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "B",
+   "exptime": 120.0,
+   "frame": "NGC1496_LIGHT_B_2025-03-09-14-35-20_120sec_GSON300_STF-8300M-SN1709_-28c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -28.2541084540509,
+   "SET-TEMP": -30.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC1496_LIGHT_-_2025-03-09_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "V",
+   "exptime": 30.0,
+   "frame": "NGC1496_LIGHT_V_2025-03-09-14-28-19_30sec_GSON300_STF-8300M-SN1709_-28c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -28.2541084540509,
+   "SET-TEMP": -30.0,
+   "XBINNING": 1
+  },
+  {
+   "night": "NGC1496_LIGHT_-_2025-03-09_-_GSON300_STF-8300M-SN1709_-_1bin",
+   "filter": "V",
+   "exptime": 120.0,
+   "frame": "NGC1496_LIGHT_V_2025-03-09-14-38-07_120sec_GSON300_STF-8300M-SN1709_-28c_1bin.fit",
+   "GAIN": 0.37,
+   "EGAIN": 0.0,
+   "OFFSET": 0,
+   "CCD-TEMP": -28.7407259102231,
+   "SET-TEMP": -30.0,
+   "XBINNING": 1
+  }
+ ]
+}

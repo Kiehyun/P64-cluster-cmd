@@ -1,0 +1,4 @@
+verdict,n,med_abs_dmu_ref,max_abs_dmu_ref,med_abs_dmu_HR23,max_abs_dmu_HR23,n_age_edge,row,ev_members,ev_rms,ev_ms_span,ev_TO_sat,ev_color_err_key,ev_gc_depth,ev_crowd,ev_sig
+GOOD,9,0.060472804520506074,0.14978830572394486,0.060472804520506074,0.14978830572394486,0,by_verdict,NA,NA,NA,NA,NA,NA,NA,NA
+MARGINAL,10,0.1365226863075506,1.8840966454913577,0.2057299765963645,1.8840966454913577,4,by_verdict,NA,NA,NA,NA,NA,NA,NA,NA
+GOOD+MARGINAL,19,NA,NA,NA,NA,NA,n_jobs_where_criterion_evaluated,19,19,15,3,11,4,19,19
