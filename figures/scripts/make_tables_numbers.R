@@ -105,7 +105,8 @@ if (length(unkc)) CL <- bind_rows(CL, tibble(cluster = unkc, name_tex = unkc, or
 
 `%|%` <- function(a, b) ifelse(is.na(a), b, a)
 fmt <- function(x, d = 2) {   # '-0.00' 같은 음의 영은 '0.00' 으로
-  s <- ifelse(is.finite(x), formatC(x, format = "f", digits = d), "---")
+  # 1e-9 relative nudge so exact binary halves (e.g. 0.0165) round the same way on Windows and Linux
+  s <- ifelse(is.finite(x), formatC(x * (1 + 1e-9), format = "f", digits = d), "---")
   sub("^-(0\\.?0*)$", "\\1", s)
 }
 sgn <- function(s) ifelse(grepl("^0\\.?0*$", s), s, sub("^([0-9])", "+\\1", s))   # 양수에 '+'
@@ -344,7 +345,7 @@ if (nrow(TSd)) {
   }
 }
 tab3 <- c(tab3, "\\bottomrule", "\\end{tabularx}",
-          sprintf("\\TableNote{$^{\\rm a}$System ID (Table~\\ref{table:systems}) and verdict (F/M) of the sets entering the combination. $(m-M)_0$ and $E(B-V)$ are inverse-variance weighted means of these sets. $\\Delta\\mu=(m-M)_0-\\mu_{\\rm lit}$ with $\\mu_{\\rm lit}=5\\log_{10}d_{\\rm lit}-5$. $^{\\rm b}$SF11: \\textcite{Schlafly2011_SF11} recalibration of the SFD map, integrated over the whole line of sight; B19: Bayestar19 at the literature distance (--- where the map did not converge); HR23: $A_V/3.1$ of \\textcite{Hunt2023_OCcensus}; H96: \\textcite{Harris1996_GC} for globular clusters. $^{\\rm c}$$\\pm$: statistical error of the combination (bootstrap and age degeneracy); $\\sigma_{\\rm tot}$ adds in quadrature the zero-point systematic error (%s~mag) and the model systematic error from metallicity and $R_V$ (Section III.\\ref{sec:distance}). $^{\\rm d}$Fitted value adopted although it exceeds the SF11 line-of-sight value (Section II.\\ref{sec:extinction_method}). $^{\\rm e}$Distance from the Sun in the 1996 catalogue of \\textcite{Harris1996_GC}; other literature distances are Gaia parallax distances of \\textcite{Hunt2023_OCcensus}.}", fmt(SIG_ZP, 3)),
+          sprintf("\\TableNote{$^{\\rm a}$System ID (Table~\\ref{table:systems}) and verdict (F/M) of the sets entering the combination. $(m-M)_0$ and $E(B-V)$ are inverse-variance weighted means of these sets. $\\Delta\\mu=(m-M)_0-\\mu_{\\rm lit}$ with $\\mu_{\\rm lit}=5\\log_{10}d_{\\rm lit}-5$. $^{\\rm b}$SF11: \\textcite{Schlafly2011_SF11} recalibration of the SFD map, integrated over the whole line of sight; B19: Bayestar19 at the literature distance (--- where the map did not converge); HR23: $A_V/3.1$ of \\textcite{Hunt2023_OCcensus}; H96: \\textcite{Harris1996_GC} for globular clusters (VizieR VII/202, 1997 revision). $^{\\rm c}$$\\pm$: statistical error of the combination (bootstrap and age degeneracy); $\\sigma_{\\rm tot}$ adds in quadrature the zero-point systematic error (%s~mag) and the model systematic error from metallicity and $R_V$ (Section III.\\ref{sec:distance}). $^{\\rm d}$Fitted value adopted although it exceeds the SF11 line-of-sight value (Section II.\\ref{sec:extinction_method}). $^{\\rm e}$Distance from the Sun in the catalogue of \\textcite{Harris1996_GC}; other literature distances are Gaia parallax distances of \\textcite{Hunt2023_OCcensus}.}", fmt(SIG_ZP, 3)),
           "\\end{WideTable}")
 writeLines(tab3, file.path(PAPER, "sub", "tab_results.tex"))
 
@@ -666,7 +667,7 @@ for (f in c(0.5, 1.5)) { ok <- reclass(f); k <- if (f < 1) "Loose" else "Strict"
   put(paste0("Thr", k, "AbsDmuMax"), fmt(max(abs(vd$d_mu_ref[ok]), na.rm = TRUE), 2))
   put(paste0("Thr", k, "Nout"), sum(abs(vd$d_mu_ref[ok]) > 0.3, na.rm = TRUE)) }
 ae <- vd |> filter(age_at_grid_edge %in% TRUE) |> left_join(D |> select(job, sys), by = "job") |> group_by(cluster) |>
-  summarise(s = paste(sys, collapse = "$\\cdot$"), .groups = "drop")
+  summarise(s = paste(sys, collapse = "·"), .groups = "drop")
 put("AgeEdgeJobs", if (nrow(ae)) paste(sprintf("%s %s", sub("^NGC", "NGC~", ae$cluster), ae$s), collapse = ", ") else "없음")
 put("ThrBaseCheck", sum(reclass(1) == base_ok))
 thrS <- sprintf("가능 판정의 문턱값을 모두 50%% 느슨하게 하면 가능 관측 세트는 %s개($|\\Delta\\mu|$ 중앙값 %s, 최대 %s등급)로 늘며 0.3등급 넘는 이탈 %s개가 섞여 들어오고, 50%% 엄격하게 하면 %s개(중앙값 %s, 최대 %s등급)로 줄지만 정확도는 나아지지 않는다. 현재 문턱은 큰 이탈을 막는 최소한의 기준으로 기능한다.",
@@ -686,7 +687,9 @@ lines <- c("% 자동 생성: scripts/make_tables_numbers.R — 손으로 고치�
            sprintf("%% 생성 %s, 입력 output/cmd/cmd_distances.csv (%s)", format(Sys.time(), "%Y-%m-%d %H:%M"),
                    format(file.mtime(results_path("cmd_distances.csv")), "%Y-%m-%d %H:%M")),
            "\\makeatletter")
-for (k in names(pv)) lines <- c(lines, sprintf("\\@namedef{pv@%s}{%s}", k, esc(as.character(pv[[k]]))))
+# 음수 부호: 하이픈 대신 수학 빼기 기호(본문·수식 어디서나 쓰이도록 \ensuremath). 2025-09 같은 범위·날짜와 -- 는 그대로.
+minus <- function(s) gsub("(^|[^0-9A-Za-z}-])-([0-9])", "\\1\\\\ensuremath{-}\\2", s, perl = TRUE)
+for (k in names(pv)) lines <- c(lines, sprintf("\\@namedef{pv@%s}{%s}", k, minus(esc(as.character(pv[[k]])))))
 lines <- c(lines, "\\makeatother")
 writeLines(lines, file.path(PAPER, "sub", "numbers.tex"))
 cat(sprintf("수치 %d개 → sub/numbers.tex, 표 4개 → sub/tab_*.tex\n", length(pv)))
