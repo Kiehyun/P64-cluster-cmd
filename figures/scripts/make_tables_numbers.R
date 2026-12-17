@@ -176,18 +176,20 @@ optic <- function(t) ifelse(t == "RiLA600", "0.6~m, $f/5$", "0.3~m, $f/4$")
 tab1 <- c("\\begin{WideTable}[htbp]", "\\centering",
           "\\caption{Observing systems (telescope + camera + binning) used for the $B$, $V$ cluster images}",
           "\\label{table:systems}",
-          "\\begin{tabularx}{\\textwidth}{@{}l l X c c c c c c@{}}", "\\toprule",
+          "\\begin{tabularx}{\\textwidth}{@{}l l >{\\raggedright\\arraybackslash}X c c c c c c@{}}", "\\toprule",
           "\\textbf{ID} & \\textbf{Telescope} & \\textbf{Camera} & \\textbf{Binning} & \\textbf{Pixel} & \\textbf{Scale$^{\\rm a}$} & \\textbf{Field$^{\\rm b}$} & \\textbf{Sets} & \\textbf{Nights (range)} \\\\",
           " & & & & ($\\mu$m) & ($''$\\,px$^{-1}$) & ($'$) & (clusters) & \\\\", "\\midrule")
 for (i in seq_len(nrow(S1))) {
   r <- S1[i, ]
-  tab1 <- c(tab1, sprintf("%s & %s (%s) & %s & $%d\\times%d$ & %s & %s & $%s\\times%s$ & %d (%d) & %d (%s--%s) \\\\",
-                          r$sys, r$tel, optic(r$tel), r$cam, r$bin, r$bin, fmt(r$pix, 2), fmt(r$scale, 3),
-                          fmt(r$fovx, 0), fmt(r$fovy, 0), r$n_jobs, r$clusters, r$nights,
-                          substr(r$d0, 1, 7), substr(r$d1, 1, 7)))
+  m0 <- substr(r$d0, 1, 7); m1 <- substr(r$d1, 1, 7)
+  rng <- if (m0 == m1) m0 else paste0(m0, "--", m1)               # 같은 달이면 한 번만
+  camtex <- sub("^(\\S+ \\S+)", "\\\\mbox{\\1}", r$cam)              # 모델명 안에서 하이픈 줄바꿈 금지
+  tab1 <- c(tab1, sprintf("%s & %s (%s) & %s & $%d\\times%d$ & %s & %s & $%s\\times%s$ & %d (%d) & %d (%s) \\\\",
+                          r$sys, r$tel, optic(r$tel), camtex, r$bin, r$bin, fmt(r$pix, 2), fmt(r$scale, 3),
+                          fmt(r$fovx, 0), fmt(r$fovy, 0), r$n_jobs, r$clusters, r$nights, rng))
 }
 tab1 <- c(tab1, "\\bottomrule", "\\end{tabularx}",
-          "\\TableNote{$^{\\rm a}$Median plate scale of the stacked images measured by the pipeline. $^{\\rm b}$Detector format divided by the binning, multiplied by the scale. G2 and G3 are two units of the same camera model, treated as separate systems. The CMOS camera of R1 was run at gain setting \\PV{StdGain} (\\PV{StdEgain}~e$^-$\\,ADU$^{-1}$) except on \\PV{HighGainDate} (gain \\PV{HighGain}, \\PV{HighEgain}~e$^-$\\,ADU$^{-1}$; Section III.\\ref{sec:multiexp}). The pixel size of R1 is before $3\\times3$ binning. An observation set is one cluster observed with one system; nights of the same system are combined into one stack, and different systems are never combined.}",
+          "\\TableNote{$^{\\rm a}$Median plate scale of the stacked images measured by the pipeline. $^{\\rm b}$Detector format divided by the binning, multiplied by the scale. G2 and G3 are two units of the same camera model, treated as separate systems. The CMOS camera of R1 was run at gain setting \\PV{StdGain} (\\PV{StdEgain}~e$^-$\\,ADU$^{-1}$) except on \\PV{HighGainDate} (gain \\PV{HighGain}, \\PV{HighEgain}~e$^-$\\,ADU$^{-1}$; Section III.\\ref{sec:multiexp}). Pixel size of R1 is unbinned.}",
           "\\end{WideTable}")
 writeLines(tab1, file.path(PAPER, "sub", "tab_systems.tex"))
 
@@ -239,7 +241,7 @@ for (i in seq_len(nrow(T2))) {
                           fmti(r$n_fit), paste0(VERD[r$verdict], np_code(r))))
 }
 tab2 <- c(tab2, "\\bottomrule", "\\end{tabularx}",
-          paste0("\\TableNote{Exp.: exposure time of the stacked frames, or shortest--longest (number of different exposure times); a set with more than one exposure time in both $B$ and $V$ is a multi-exposure set. FWHM: median of the $V$ frames; $N_{\\rm cmp}$: Gaia synthetic-photometry comparison stars used for $V$; RMS: scatter of the standardization residuals; $N_{\\rm fit}$: members used in the isochrone fit. $^{\\rm a}$UT date in the file name, or first--last month (number of nights). $^{\\rm b}$Main photometry: P = PSF, A = aperture (Section II.\\ref{sec:standardization}). $^{\\rm c}$Brightest well-measured star, from the long-exposure stack $\\to$ including the short-exposure stack. $^{\\rm d}$Verdict of distance feasibility: F = feasible, M = marginal, N = not feasible (Section II.\\ref{sec:feasibility}), with the reason for N: cmp = fewer than 8 comparison stars (standardization impossible), list = no membership list (not in Hunt \\& Reffert 2023 and no proper-motion clump), fit = fewer than 10 members for the fit. Coma = Coma Star Cluster (Melotte~111).", rej_note, "}"),
+          paste0("\\TableNote{Exp.: exposure time, or shortest--longest (number of exposure times). FWHM: median of the $V$ frames; $N_{\\rm cmp}$: Gaia synthetic-photometry comparison stars used for $V$; RMS: scatter of the standardization residuals; $N_{\\rm fit}$: members used in the isochrone fit. $^{\\rm a}$UT date in the file name, or first--last month (number of nights). $^{\\rm b}$Main photometry: P = PSF, A = aperture (Section II.\\ref{sec:standardization}). $^{\\rm c}$Brightest well-measured star, from the long-exposure stack $\\to$ including the short-exposure stack. $^{\\rm d}$Verdict of distance feasibility: F = feasible, M = marginal, N = not feasible (Section II.\\ref{sec:feasibility}), reasons for N: cmp = fewer than 8 comparison stars, list = no membership list, fit = fewer than 10 members.", rej_note, "}"),
           "\\end{WideTable}")
 writeLines(tab2, file.path(PAPER, "sub", "tab_obslog.tex"))
 
@@ -345,7 +347,7 @@ if (nrow(TSd)) {
   }
 }
 tab3 <- c(tab3, "\\bottomrule", "\\end{tabularx}",
-          sprintf("\\TableNote{$^{\\rm a}$System ID (Table~\\ref{table:systems}) and verdict (F/M) of the sets entering the combination. $(m-M)_0$ and $E(B-V)$ are inverse-variance weighted means of these sets. $\\Delta\\mu=(m-M)_0-\\mu_{\\rm lit}$ with $\\mu_{\\rm lit}=5\\log_{10}d_{\\rm lit}-5$. $^{\\rm b}$SF11: \\textcite{Schlafly2011_SF11} recalibration of the SFD map, integrated over the whole line of sight; B19: Bayestar19 at the literature distance (--- where the map did not converge); HR23: $A_V/3.1$ of \\textcite{Hunt2023_OCcensus}; H96: \\textcite{Harris1996_GC} for globular clusters (VizieR VII/202, 1997 revision). $^{\\rm c}$$\\pm$: statistical error of the combination (bootstrap and age degeneracy); $\\sigma_{\\rm tot}$ adds in quadrature the zero-point systematic error (%s~mag) and the model systematic error from metallicity and $R_V$ (Section III.\\ref{sec:distance}). $^{\\rm d}$Fitted value adopted although it exceeds the SF11 line-of-sight value (Section II.\\ref{sec:extinction_method}). $^{\\rm e}$Distance from the Sun in the catalogue of \\textcite{Harris1996_GC}; other literature distances are Gaia parallax distances of \\textcite{Hunt2023_OCcensus}.}", fmt(SIG_ZP, 3)),
+          sprintf("\\TableNote{$^{\\rm a}$System ID (Table~\\ref{table:systems}) and verdict (F/M) of the sets entering the combination. $(m-M)_0$ and $E(B-V)$ are inverse-variance weighted means of these sets. $\\Delta\\mu=(m-M)_0-\\mu_{\\rm lit}$. $^{\\rm b}$Independent reddening (Section II.\\ref{sec:extinction_method}): SF11, whole line of sight; B19, Bayestar19 at the literature distance (--- not converged); HR23, $A_V/3.1$ of \\textcite{Hunt2023_OCcensus}; H96, \\textcite{Harris1996_GC} (VizieR VII/202). $^{\\rm c}$$\\pm$: statistical error; $\\sigma_{\\rm tot}$ adds the zero-point (%s~mag) and model systematic errors (Section III.\\ref{sec:distance}). $^{\\rm d}$Fitted value adopted although it exceeds the SF11 line-of-sight value (Section II.\\ref{sec:extinction_method}). $^{\\rm e}$Distance from the Sun in the catalogue of \\textcite{Harris1996_GC}; other literature distances are Gaia parallax distances of \\textcite{Hunt2023_OCcensus}.}", fmt(SIG_ZP, 3)),
           "\\end{WideTable}")
 writeLines(tab3, file.path(PAPER, "sub", "tab_results.tex"))
 
